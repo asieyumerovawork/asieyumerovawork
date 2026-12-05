@@ -4,7 +4,7 @@ Self-employed web developer — PHP, Python, SQL. WordPress fixes, small web app
 automation and reporting.
 
 **Currently building**
-- Reading Time — a small WordPress plugin (PHP)
+- [Reading Time](https://github.com/asieyumerovawork/wp-reading-time) — a small WordPress plugin (PHP)
 - Excel Report Generator — Python tool for automated reports
 
 **Stack:** PHP · Python · SQL · HTML/CSS · Excel/VBA · WordPress
