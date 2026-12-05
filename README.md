@@ -5,7 +5,7 @@ automation and reporting.
 
 **Currently building**
 - [Reading Time](https://github.com/asieyumerovawork/wp-reading-time) — a small WordPress plugin (PHP)
-- Excel Report Generator — Python tool for automated reports
+- [Excel Report Generator](https://github.com/asieyumerovawork/excel-report-generator) — Python tool for automated reports
 
 **Stack:** PHP · Python · SQL · HTML/CSS · Excel/VBA · WordPress
 
